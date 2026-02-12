@@ -1,23 +1,27 @@
-import logo from './logo.svg';
-import './App.css';
+import React, { useState } from 'react';
+import ControlledInput from './components/ControlledInput';
 
 function App() {
+  const [showMessage, setShowMessage] = useState(true);
+
+  const handleToggleClick = () => {
+    setShowMessage(!showMessage);
+  };
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div style={{ padding: "20px" }}>
+      <h1>React Event Handling Assignment</h1>
+
+      <button onClick={handleToggleClick}>
+        Toggle Message
+      </button>
+
+      {showMessage && <p>Hello from React Events!</p>}
+
+      <hr />
+
+      <h2>Controlled Input</h2>
+      <ControlledInput />
     </div>
   );
 }
