@@ -21,6 +21,8 @@ function App() {
       <hr />
 
       <h2>Controlled Input</h2>
+      <h1>React Event Handling Assignment - Updated</h1>
+
       <ControlledInput />
     </div>
   );
